@@ -1,0 +1,26 @@
+# Insights & Tips LinkedIn Post Template
+
+Productivity Insight
+
+{{insight_title}}
+
+{{insight_description}}
+
+Here's what worked for me:
+
+{% for tip in tips %}
+{{loop.index}}. {{tip}}
+{% endfor %}
+
+{% if results %}
+Results:
+{% for result in results %}
+- {{result}}
+{% endfor %}
+{% endif %}
+
+{% if call_to_action %}
+{{call_to_action}}
+{% endif %}
+
+#productivitytips #automation #efficiency #worksmarter

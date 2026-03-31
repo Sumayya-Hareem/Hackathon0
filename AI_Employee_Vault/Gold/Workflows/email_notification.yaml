@@ -1,0 +1,52 @@
+# Email Notification Workflow
+# Sends daily summary emails based on vault activity
+
+id: email_notification
+name: Daily Email Notification
+description: Send daily summary email with vault statistics and pending actions
+
+trigger:
+  type: schedule
+  schedule: daily 09:00
+
+max_retries: 3
+
+steps:
+  - id: gather_stats
+    name: Gather Vault Statistics
+    action: get_vault_stats
+    params:
+      include_analytics: true
+    on_error: fail
+
+  - id: check_pending
+    name: Check Pending Actions
+    action: count_pending_actions
+    params:
+      folder: Needs_Action
+    on_error: continue
+
+  - id: generate_summary
+    name: Generate Email Summary
+    action: generate_email_summary
+    params:
+      template: daily_summary
+      include_stats: true
+    on_error: fail
+
+  - id: send_email
+    name: Send Email
+    action: send_email
+    params:
+      subject: "Daily AI Employee Summary"
+      to: "{{user_email}}"
+      body: "{{context.email_summary}}"
+    condition: context.get('pending_actions', 0) > 0
+    on_error: retry
+
+  - id: log_completion
+    name: Log Completion
+    action: log
+    params:
+      message: "Daily email notification workflow completed"
+    on_error: continue

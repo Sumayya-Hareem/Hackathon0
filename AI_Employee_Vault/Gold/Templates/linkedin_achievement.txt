@@ -1,0 +1,25 @@
+# Achievement Highlight LinkedIn Post Template
+
+Achievement Unlocked!
+
+{{achievement_title}}
+
+{{achievement_description}}
+
+Stats:
+- Duration: {{duration}}
+- Impact: {{impact}}
+- Key Metric: {{key_metric}}
+
+{% if lessons_learned %}
+What I learned:
+{% for lesson in lessons_learned %}
+- {{lesson}}
+{% endfor %}
+{% endif %}
+
+{% if next_goals %}
+Next up: {{next_goals}}
+{% endif %}
+
+#achievement #milestone #productivity #automation

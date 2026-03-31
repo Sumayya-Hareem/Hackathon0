@@ -1,0 +1,43 @@
+# Weekly Summary Email Template
+
+Subject: Weekly AI Employee Report - Week of {{week_start}}
+
+Hello,
+
+Here is your weekly summary for the week of {{week_start}} to {{week_end}}:
+
+## Weekly Overview
+- Total Tasks Completed: {{total_completed}}
+- Total Tasks Created: {{total_created}}
+- Net Progress: {{net_progress}}
+- Weekly Completion Rate: {{completion_rate|percentage}}
+
+## Performance Trends
+- Success Rate: {{success_rate|percentage}} ({{trend_direction}} from last week)
+- Average Daily Tasks: {{avg_daily_tasks|format_number}}
+- Most Productive Day: {{most_productive_day}}
+
+## Top Achievements This Week
+{% for achievement in top_achievements %}
+{{loop.index}}. {{achievement}}
+{% endfor %}
+
+## Areas for Improvement
+{% if improvement_areas %}
+{% for area in improvement_areas %}
+- {{area}}
+{% endfor %}
+{% else %}
+- No areas identified - great work!
+{% endif %}
+
+## Next Week's Focus
+{% for focus in next_week_focus %}
+- {{focus}}
+{% endfor %}
+
+---
+Best regards,
+AI Employee Automation System
+
+Generated on {{generated_date|format_date('%B %d, %Y at %H:%M')}}

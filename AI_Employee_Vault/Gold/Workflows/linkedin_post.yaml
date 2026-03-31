@@ -1,0 +1,52 @@
+# LinkedIn Post Workflow
+# Generates and posts LinkedIn content from vault activity
+
+id: linkedin_post
+name: LinkedIn Content Generation
+description: Generate and post LinkedIn content based on weekly achievements
+
+trigger:
+  type: schedule
+  schedule: weekly monday 10:00
+
+max_retries: 3
+
+steps:
+  - id: analyze_week
+    name: Analyze Weekly Activity
+    action: analyze_weekly_activity
+    params:
+      days: 7
+    on_error: fail
+
+  - id: check_threshold
+    name: Check Activity Threshold
+    action: check_threshold
+    params:
+      field: completed_tasks
+      threshold: 5
+    on_error: continue
+
+  - id: generate_post
+    name: Generate LinkedIn Post
+    action: generate_linkedin_post
+    params:
+      template: professional_update
+      data: "{{context.weekly_stats}}"
+    condition: context.get('threshold_met', False)
+    on_error: fail
+
+  - id: review_post
+    name: Save for Review
+    action: save_for_approval
+    params:
+      content: "{{context.post_content}}"
+      folder: Pending_Approval
+    on_error: fail
+
+  - id: log_generation
+    name: Log Post Generation
+    action: log
+    params:
+      message: "LinkedIn post generated and saved for approval"
+    on_error: continue

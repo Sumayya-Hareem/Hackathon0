@@ -1,0 +1,34 @@
+# Alert Notification Email Template
+
+Subject: [{{severity|upper}}] AI Employee Alert - {{alert_title}}
+
+ALERT NOTIFICATION
+==================
+
+Severity: {{severity|upper}}
+Time: {{timestamp|format_date('%Y-%m-%d %H:%M:%S')}}
+Component: {{component}}
+
+## Alert Details
+
+{{alert_message}}
+
+## Affected Systems
+{% for system in affected_systems %}
+- {{system}}
+{% endfor %}
+
+## Recommended Actions
+{% for action in recommended_actions %}
+{{loop.index}}. {{action}}
+{% endfor %}
+
+{% if additional_info %}
+## Additional Information
+
+{{additional_info}}
+{% endif %}
+
+---
+This is an automated alert from AI Employee Automation System.
+Alert ID: {{alert_id}}

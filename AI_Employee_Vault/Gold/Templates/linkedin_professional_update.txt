@@ -1,0 +1,21 @@
+# Professional Update LinkedIn Post Template
+
+Weekly Productivity Update
+
+This week I accomplished:
+- {{completed_tasks}} tasks completed
+- {{success_rate|percentage}} success rate
+- {{key_achievement}}
+
+{% if milestone %}
+Milestone: {{milestone}}
+{% endif %}
+
+{% if insights %}
+Key Insights:
+{% for insight in insights %}
+- {{insight}}
+{% endfor %}
+{% endif %}
+
+#productivity #automation #aiemployee #worksmarter

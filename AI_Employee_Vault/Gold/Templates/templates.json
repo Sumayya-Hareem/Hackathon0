@@ -1,0 +1,173 @@
+{
+  "templates": [
+    {
+      "template_id": "test_batch",
+      "name": "Test Batch",
+      "template_type": "email",
+      "content": "Hello {{name}}, you have {{count}} messages.",
+      "description": "",
+      "variables": [
+        "name",
+        "count"
+      ],
+      "metadata": {},
+      "created_at": "2026-03-31T22:33:42.735118",
+      "updated_at": "2026-03-31T22:37:46.972346",
+      "usage_count": 6
+    },
+    {
+      "template_id": "daily_summary_email",
+      "name": "Daily Summary Email",
+      "template_type": "email",
+      "content": "Subject: Daily AI Employee Summary - {{date}}\n\nHello,\n\nHere is your daily summary:\n\n- Total Tasks: {{total_tasks}}\n- Completed: {{completed_tasks}}\n- Pending: {{pending_tasks}}\n- Completion Rate: {{completion_rate}}%\n\n{% if urgent_tasks %}\nUrgent Tasks:\n{% for task in urgent_tasks %}\n- {{task}}\n{% endfor %}\n{% endif %}\n\nBest regards,\nAI Employee",
+      "description": "Daily summary email template",
+      "variables": [
+        "date",
+        "total_tasks",
+        "completed_tasks",
+        "pending_tasks",
+        "completion_rate",
+        "urgent_tasks"
+      ],
+      "metadata": {},
+      "created_at": "2026-03-31T22:34:32.095229",
+      "updated_at": "2026-03-31T22:37:46.946676",
+      "usage_count": 7
+    },
+    {
+      "template_id": "weekly_achievement",
+      "name": "Weekly Achievement Post",
+      "template_type": "linkedin",
+      "content": "Weekly Productivity Update\n\nThis week I accomplished:\n- {{completed_tasks}} tasks completed\n- {{success_rate}}% success rate\n- {{key_achievement}}\n\n{% if milestone %}\nMilestone: {{milestone}}\n{% endif %}\n\n#productivity #automation #aiemployee",
+      "description": "Weekly achievement LinkedIn post",
+      "variables": [
+        "completed_tasks",
+        "success_rate",
+        "key_achievement",
+        "milestone"
+      ],
+      "metadata": {},
+      "created_at": "2026-03-31T22:36:47.598245",
+      "updated_at": "2026-03-31T22:37:46.909816",
+      "usage_count": 1
+    },
+    {
+      "template_id": "test_template",
+      "name": "Test Template",
+      "template_type": "email",
+      "content": "Hello {{name}}",
+      "description": "",
+      "variables": [
+        "name"
+      ],
+      "metadata": {},
+      "created_at": "2026-03-31T22:41:39.859652",
+      "updated_at": "2026-03-31T22:41:39.859666",
+      "usage_count": 0
+    },
+    {
+      "template_id": "test_get",
+      "name": "Test Get",
+      "template_type": "email",
+      "content": "Test content",
+      "description": "",
+      "variables": [],
+      "metadata": {},
+      "created_at": "2026-03-31T22:41:39.875596",
+      "updated_at": "2026-03-31T22:41:39.878820",
+      "usage_count": 1
+    },
+    {
+      "template_id": "email_test",
+      "name": "Email Test",
+      "template_type": "email",
+      "content": "Email content",
+      "description": "",
+      "variables": [],
+      "metadata": {},
+      "created_at": "2026-03-31T22:41:39.884758",
+      "updated_at": "2026-03-31T22:41:39.884760",
+      "usage_count": 0
+    },
+    {
+      "template_id": "linkedin_test",
+      "name": "LinkedIn Test",
+      "template_type": "linkedin",
+      "content": "LinkedIn content",
+      "description": "",
+      "variables": [],
+      "metadata": {},
+      "created_at": "2026-03-31T22:41:39.888702",
+      "updated_at": "2026-03-31T22:41:39.888705",
+      "usage_count": 0
+    },
+    {
+      "template_id": "search_test",
+      "name": "Daily Summary",
+      "template_type": "email",
+      "content": "Content",
+      "description": "Daily summary email",
+      "variables": [],
+      "metadata": {},
+      "created_at": "2026-03-31T22:41:39.894243",
+      "updated_at": "2026-03-31T22:41:39.894246",
+      "usage_count": 0
+    },
+    {
+      "template_id": "test_update",
+      "name": "Test Update",
+      "template_type": "email",
+      "content": "Updated content",
+      "description": "",
+      "variables": [],
+      "metadata": {},
+      "created_at": "2026-03-31T22:41:39.906636",
+      "updated_at": "2026-03-31T22:41:39.920774",
+      "usage_count": 1
+    },
+    {
+      "template_id": "render_test",
+      "name": "Render Test",
+      "template_type": "email",
+      "content": "Hello {{name}}, you have {{count}} messages.",
+      "description": "",
+      "variables": [
+        "name",
+        "count"
+      ],
+      "metadata": {},
+      "created_at": "2026-03-31T22:41:39.928779",
+      "updated_at": "2026-03-31T22:41:40.094048",
+      "usage_count": 8
+    },
+    {
+      "template_id": "conditional_test",
+      "name": "Conditional Test",
+      "template_type": "email",
+      "content": "{% if show %}Visible{% endif %}",
+      "description": "",
+      "variables": [
+        "show"
+      ],
+      "metadata": {},
+      "created_at": "2026-03-31T22:41:39.952748",
+      "updated_at": "2026-03-31T22:41:39.975051",
+      "usage_count": 2
+    },
+    {
+      "template_id": "loop_test",
+      "name": "Loop Test",
+      "template_type": "email",
+      "content": "{% for item in items %}{{item}}\n{% endfor %}",
+      "description": "",
+      "variables": [
+        "items"
+      ],
+      "metadata": {},
+      "created_at": "2026-03-31T22:41:40.024900",
+      "updated_at": "2026-03-31T22:41:40.032317",
+      "usage_count": 1
+    }
+  ],
+  "last_updated": "2026-03-31T22:41:40.094401"
+}

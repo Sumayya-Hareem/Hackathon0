@@ -1,0 +1,107 @@
+{
+  "last_updated": "2026-03-31T22:18:12.677436",
+  "integrations": {
+    "gmail_primary": {
+      "name": "gmail_primary",
+      "status": "pending",
+      "last_sync": null,
+      "error_count": 0,
+      "config": {
+        "name": "gmail_primary",
+        "status": "pending",
+        "last_sync": null,
+        "error_count": 0,
+        "config": {
+          "name": "gmail_primary",
+          "status": "error",
+          "last_sync": null,
+          "error_count": 1,
+          "config": {
+            "description": "Primary Gmail account",
+            "user": "",
+            "type": "gmail",
+            "registered_at": "2026-03-31T22:11:57.656453",
+            "last_error": "Gmail credentials not configured",
+            "last_error_time": "2026-03-31T22:11:57.670215"
+          }
+        }
+      }
+    },
+    "linkedin_main": {
+      "name": "linkedin_main",
+      "status": "pending",
+      "last_sync": null,
+      "error_count": 0,
+      "config": {
+        "name": "linkedin_main",
+        "status": "pending",
+        "last_sync": null,
+        "error_count": 0,
+        "config": {
+          "name": "linkedin_main",
+          "status": "error",
+          "last_sync": null,
+          "error_count": 1,
+          "config": {
+            "description": "Main LinkedIn account",
+            "type": "linkedin",
+            "registered_at": "2026-03-31T22:11:57.660636",
+            "last_error": "LinkedIn token not configured",
+            "last_error_time": "2026-03-31T22:11:57.673272"
+          }
+        }
+      }
+    },
+    "webhook_notifications": {
+      "name": "webhook_notifications",
+      "status": "pending",
+      "last_sync": null,
+      "error_count": 0,
+      "config": {
+        "name": "webhook_notifications",
+        "status": "pending",
+        "last_sync": null,
+        "error_count": 0,
+        "config": {
+          "name": "webhook_notifications",
+          "status": "active",
+          "last_sync": "2026-03-31T22:11:57.682819",
+          "error_count": 0,
+          "config": {
+            "description": "Notification webhook",
+            "url": "https://example.com/webhook",
+            "type": "webhook",
+            "registered_at": "2026-03-31T22:11:57.666548"
+          }
+        }
+      }
+    },
+    "test_get": {
+      "name": "test_get",
+      "status": "pending",
+      "last_sync": null,
+      "error_count": 0,
+      "config": {
+        "name": "test_get",
+        "status": "active",
+        "last_sync": null,
+        "error_count": 0,
+        "config": {
+          "type": "api",
+          "registered_at": "2026-03-31T22:18:12.664029"
+        }
+      }
+    },
+    "test_integration": {
+      "name": "test_integration",
+      "status": "active",
+      "last_sync": null,
+      "error_count": 0,
+      "config": {
+        "endpoint": "https://api.example.com",
+        "type": "api",
+        "registered_at": "2026-03-31T22:18:12.676537"
+      }
+    }
+  }
+}

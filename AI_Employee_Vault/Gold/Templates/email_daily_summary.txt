@@ -1,0 +1,38 @@
+# Daily Summary Email Template
+
+Subject: Daily AI Employee Summary - {{date}}
+
+Hello,
+
+Here is your daily summary for {{date}}:
+
+## Task Overview
+- Total Tasks: {{total_tasks}}
+- Completed: {{completed_tasks}}
+- Pending: {{pending_tasks}}
+- Completion Rate: {{completion_rate|percentage}}
+
+## Performance Metrics
+- Success Rate: {{success_rate|percentage}}
+- Average Time per Task: {{avg_time}} minutes
+- Productivity Score: {{productivity_score}}/100
+
+{% if urgent_tasks %}
+## Urgent Tasks Requiring Attention
+{% for task in urgent_tasks %}
+- {{task}}
+{% endfor %}
+{% endif %}
+
+{% if achievements %}
+## Today's Achievements
+{% for achievement in achievements %}
+- {{achievement}}
+{% endfor %}
+{% endif %}
+
+---
+Best regards,
+AI Employee Automation System
+
+This is an automated message. Please do not reply to this email.

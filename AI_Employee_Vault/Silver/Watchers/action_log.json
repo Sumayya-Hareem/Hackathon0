@@ -1,0 +1,37 @@
+{
+  "actions": [
+    {
+      "id": 1,
+      "timestamp": "2026-03-31T21:46:52.311475",
+      "action_type": "send_email",
+      "description": "Send summary email to client",
+      "status": "PENDING_APPROVAL",
+      "details": {
+        "recipient": "client@example.com",
+        "subject": "Weekly Summary",
+        "content_preview": "This week's accomplishments..."
+      }
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-03-31T21:46:52.319461",
+      "action_type": "send_email",
+      "description": "Send summary email to client",
+      "status": "REJECTED",
+      "details": {
+        "reason": "User rejected"
+      }
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-03-31T21:46:52.329328",
+      "action_type": "update_dashboard",
+      "description": "Update vault dashboard with current stats",
+      "status": "EXECUTED_SUCCESS",
+      "details": {
+        "result": "Dashboard updated"
+      }
+    }
+  ],
+  "total_count": 3
+}

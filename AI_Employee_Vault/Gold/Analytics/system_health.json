@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-03-31T22:47:23.615334",
+  "overall_status": "degraded",
+  "health_score": 90,
+  "checks": [
+    {
+      "check": "disk_space",
+      "status": "healthy",
+      "message": "Disk space healthy (43.6% used)",
+      "details": {
+        "total_gb": 243.27,
+        "used_gb": 106.14,
+        "free_gb": 137.14,
+        "percent_used": 43.6
+      },
+      "timestamp": "2026-03-31T22:47:22.613939"
+    },
+    {
+      "check": "memory",
+      "status": "degraded",
+      "message": "Memory usage high (84.1% used)",
+      "details": {
+        "total_gb": 7.87,
+        "available_gb": 1.25,
+        "used_gb": 6.62,
+        "percent_used": 84.1
+      },
+      "timestamp": "2026-03-31T22:47:22.614042"
+    },
+    {
+      "check": "cpu",
+      "status": "healthy",
+      "message": "CPU healthy (55.2% used)",
+      "details": {
+        "cpu_percent": 55.2,
+        "cpu_count": 8,
+        "cpu_freq_mhz": 1600.0
+      },
+      "timestamp": "2026-03-31T22:47:23.614992"
+    },
+    {
+      "check": "vault_structure",
+      "status": "healthy",
+      "message": "All vault folders present",
+      "details": {
+        "total_folders": 7,
+        "missing_folders": [],
+        "vault_path": "C:\\FTE_Agent\\AI_Employee_Vault"
+      },
+      "timestamp": "2026-03-31T22:47:23.615172"
+    },
+    {
+      "check": "config_files",
+      "status": "healthy",
+      "message": "All config files present",
+      "details": {
+        "total_files": 2,
+        "missing_files": []
+      },
+      "timestamp": "2026-03-31T22:47:23.615285"
+    }
+  ],
+  "summary": {
+    "total_checks": 5,
+    "healthy": 4,
+    "degraded": 1,
+    "unhealthy": 0,
+    "unknown": 0
+  }
+}

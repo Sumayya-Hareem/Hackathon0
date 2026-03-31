@@ -1,0 +1,52 @@
+# File Processing Workflow
+# Automatically processes new files in Inbox folder
+
+id: file_processing
+name: Inbox File Processing
+description: Classify and move files from Inbox to appropriate folders
+
+trigger:
+  type: file_created
+  folder: Inbox
+  pattern: "*.md"
+
+max_retries: 2
+
+steps:
+  - id: read_file
+    name: Read File Content
+    action: read_file
+    params:
+      file_path: "{{trigger.file_path}}"
+    on_error: fail
+
+  - id: classify_content
+    name: Classify Content
+    action: classify_content
+    params:
+      content: "{{context.file_content}}"
+    on_error: fail
+
+  - id: move_file
+    name: Move to Destination
+    action: move_file
+    params:
+      source: "{{trigger.file_path}}"
+      destination: "{{context.classification}}"
+    on_error: retry
+
+  - id: update_dashboard
+    name: Update Dashboard
+    action: update_dashboard
+    params:
+      action: file_processed
+      classification: "{{context.classification}}"
+    on_error: continue
+
+  - id: notify_if_urgent
+    name: Notify if Urgent
+    action: notify
+    params:
+      message: "Urgent task detected: {{trigger.file_name}}"
+    condition: context.get('classification') == 'Needs_Action' and context.get('priority') == 'urgent'
+    on_error: continue

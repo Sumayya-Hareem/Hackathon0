@@ -1,0 +1,52 @@
+# Performance Monitoring Workflow
+# Monitors system performance and generates alerts
+
+id: performance_monitoring
+name: Performance Monitoring
+description: Monitor vault performance metrics and alert on anomalies
+
+trigger:
+  type: schedule
+  schedule: every 30 minutes
+
+max_retries: 2
+
+steps:
+  - id: collect_metrics
+    name: Collect Performance Metrics
+    action: collect_performance_metrics
+    params:
+      include_trends: true
+    on_error: fail
+
+  - id: calculate_score
+    name: Calculate Performance Score
+    action: calculate_performance_score
+    params:
+      metrics: "{{context.metrics}}"
+    on_error: continue
+
+  - id: check_anomalies
+    name: Check for Anomalies
+    action: check_anomalies
+    params:
+      threshold: 20
+      metric: completion_rate
+    on_error: continue
+
+  - id: alert_low_performance
+    name: Alert on Low Performance
+    action: send_alert
+    params:
+      severity: warning
+      message: "Performance score below threshold: {{context.performance_score}}"
+    condition: context.get('performance_score', 100) < 60
+    on_error: retry
+
+  - id: save_snapshot
+    name: Save Performance Snapshot
+    action: save_performance_snapshot
+    params:
+      metrics: "{{context.metrics}}"
+      score: "{{context.performance_score}}"
+    on_error: continue

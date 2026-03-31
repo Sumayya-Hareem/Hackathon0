@@ -1,0 +1,37 @@
+{
+  "snapshots": [
+    {
+      "timestamp": "2026-03-31T22:08:40.728080",
+      "vault_stats": {
+        "bronze_inbox": 0,
+        "bronze_needs_action": 4,
+        "bronze_done": 2,
+        "silver_pending_approval": 2,
+        "silver_approved": 0,
+        "silver_rejected": 0,
+        "silver_plans": 1,
+        "gold_analytics": 2,
+        "gold_integrations": 0,
+        "gold_workflows": 0,
+        "gold_templates": 0,
+        "bronze_total": 6,
+        "silver_total": 3,
+        "gold_total": 2,
+        "grand_total": 11
+      },
+      "productivity": {
+        "completion_rate": 33.33333333333333,
+        "active_tasks": 4,
+        "completed_tasks": 2,
+        "pending_approvals": 2,
+        "weekly_actions": 3,
+        "success_rate": 33.33333333333333,
+        "total_items_managed": 11
+      },
+      "actions_7d": 3,
+      "success_rate": 33.33333333333333,
+      "completion_rate": 33.33333333333333
+    }
+  ],
+  "kpis": {}
+}

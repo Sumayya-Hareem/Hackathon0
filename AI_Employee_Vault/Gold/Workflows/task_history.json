@@ -1,0 +1,76 @@
+{
+  "executions": [
+    {
+      "timestamp": "2026-03-31T22:21:22.138260",
+      "task_id": "task_1",
+      "task_name": "Immediate Task",
+      "status": "completed",
+      "result": {
+        "success": true,
+        "task_id": "task_1",
+        "result": "Task 1 completed",
+        "execution_time": 0.000674
+      }
+    },
+    {
+      "timestamp": "2026-03-31T22:21:22.145854",
+      "task_id": "task_fail",
+      "task_name": "Failing Task",
+      "status": "failed",
+      "result": {
+        "success": false,
+        "task_id": "task_fail",
+        "error": "Intentional failure for testing",
+        "retry_count": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-31T22:21:24.164054",
+      "task_id": "task_fail",
+      "task_name": "Failing Task",
+      "status": "failed",
+      "result": {
+        "success": false,
+        "task_id": "task_fail",
+        "error": "Intentional failure for testing",
+        "retry_count": 2
+      }
+    },
+    {
+      "timestamp": "2026-03-31T22:21:25.177053",
+      "task_id": "task_2",
+      "task_name": "Delayed Task",
+      "status": "completed",
+      "result": {
+        "success": true,
+        "task_id": "task_2",
+        "result": "Task 2 completed with: Hello from delayed task",
+        "execution_time": 0.002787
+      }
+    },
+    {
+      "timestamp": "2026-03-31T22:21:27.185753",
+      "task_id": "task_recurring",
+      "task_name": "Recurring Task",
+      "status": "completed",
+      "result": {
+        "success": true,
+        "task_id": "task_recurring",
+        "result": "Task 1 completed",
+        "execution_time": 0.000805
+      }
+    },
+    {
+      "timestamp": "2026-03-31T22:21:28.193516",
+      "task_id": "task_fail",
+      "task_name": "Failing Task",
+      "status": "failed",
+      "result": {
+        "success": false,
+        "task_id": "task_fail",
+        "error": "Intentional failure for testing",
+        "retry_count": 3
+      }
+    }
+  ]
+}
